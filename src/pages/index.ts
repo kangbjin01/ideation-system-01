@@ -1,0 +1,12 @@
+export { Dashboard } from './Dashboard'
+export { Projects } from './Projects'
+export { Research } from './Research'
+export { Ideas } from './Ideas'
+export { Mindmap } from './Mindmap'
+export { Scoring } from './Scoring'
+export { Experiments } from './Experiments'
+export { PRD } from './PRD'
+export { Handoff } from './Handoff'
+export { Templates } from './Templates'
+export { Settings } from './Settings'
+
